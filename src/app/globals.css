@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #0d0f0e;
+  --panel: #161918;
+  --seam: #242927;
+  --bone: #e8e6df;
+  --ash: #8a918c;
+  --amber: #f5a623;
+}
+
+html { color-scheme: dark; }
+
+body {
+  background:
+    radial-gradient(1200px 500px at 80% -10%, rgba(245, 166, 35, 0.06), transparent 60%),
+    repeating-linear-gradient(0deg, transparent 0 39px, rgba(255,255,255,0.018) 39px 40px),
+    var(--ink);
+  color: var(--bone);
+  min-height: 100vh;
+}
+
+::selection { background: var(--amber); color: var(--ink); }
+
+.hazard {
+  background: repeating-linear-gradient(
+    -45deg, var(--amber) 0 10px, var(--ink) 10px 20px
+  );
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.rise { animation: rise .45s ease both; }
+.rise-1 { animation-delay: .05s; }
+.rise-2 { animation-delay: .12s; }
+.rise-3 { animation-delay: .19s; }
+.rise-4 { animation-delay: .26s; }
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .35; }
+}
+.live-dot { animation: pulse-dot 1.6s ease-in-out infinite; }
+
+:root {
+  --font-display: "Barlow Condensed";
+  --font-mono: "IBM Plex Mono";
+}
