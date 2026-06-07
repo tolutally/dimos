@@ -1,0 +1,11 @@
+node_modules
+
+# Next.js build artifacts
+.next
+
+# Local environment secrets
+.env.local
+.env.*.local
+
+# Optional: keep this trackable for onboarding
+!.env.example
